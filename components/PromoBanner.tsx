@@ -10,7 +10,7 @@ export default function PromoBanner() {
     <div className="fixed top-0 left-0 w-full z-[60] h-12 flex items-center bg-bm-main text-white">
       <div className="max-w-[1024px] mx-auto flex items-center justify-center gap-3 sm:gap-4 px-3 w-full text-center">
         <p className="text-xs sm:text-base font-medium leading-tight">
-          Sichere dir 15% Rabatt auf die Tanzsneaker von Dancing Queen Shoes
+          Sichere dir 15% Rabatt auf die Tanzschuhe von Dancing Queen
         </p>
         <Link
           href={PROMO_URL}

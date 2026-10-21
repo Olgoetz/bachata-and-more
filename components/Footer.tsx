@@ -88,7 +88,7 @@ const Footer = () => {
                   rel="noreferrer"
                   target="_blank"
                 >
-                  Dancing Queens Shoes
+                  Dancing Queens
                 </a>
               </li>
               <li>
