@@ -1,6 +1,6 @@
 const Dataprivacy = () => {
   return (
-    <div id="events" className="py-10 bg-white">
+    <div id="events" className="pt-40 pb-10 bg-white">
       <div className="container px-4 mx-auto">
         <div className="text-justify">
           <h1 className="my-4 text-xl uppercase font-bold text-[#FFC08E]">

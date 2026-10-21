@@ -17,8 +17,8 @@ const Footer = () => {
   return (
     <div className="w-full bg-black px-5 pt-16 pb-2">
       <div className="max-w-[1024px] mx-auto">
-        <div className="grid md:grid-cols-2 md:gap-x-3">
-          <div className="flex flex-col justify-center">
+        <div className="grid md:grid-cols-2 md:gap-x-3 md:items-start">
+          <div className="flex flex-col">
             <h1 className="text-3xl font-bold text-[#FFC08E]">
               Bachata & More
             </h1>
@@ -79,9 +79,29 @@ const Footer = () => {
               </li>
             </ul>
           </div>
-          {/* <div className="flex flex-col my-4 w-full mx-auto justify-center">
-            <DownloadConceptButton />
-          </div> */}
+          <div className="flex flex-col mt-6 md:mt-0">
+            <h2 className="text-3xl font-bold text-[#FFC08E]">Partner</h2>
+            <ul className="flex flex-col gap-1 mt-2 text-white text-[12px]">
+              <li>
+                <a
+                  href="https://www.dancing-queens.com/michioli15"
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  Dancing Queens Shoes
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.michaela-s%C3%BC%C3%9Fbauer.de"
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  Michaela Süßbauer
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
         <div className="flex flex-col text-sm text-white pt-5">
           <div className="flex justify-center pb-3">

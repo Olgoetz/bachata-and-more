@@ -74,8 +74,8 @@ function Navbar() {
         {/* Navbar */}
         <div
           className={clsx(
-            "fixed navbar  bg-white w-full transition-transform duration-300",
-            showNavbar ? "translate-y-0" : "-translate-y-full",
+            "fixed top-12 navbar bg-white w-full transition-transform duration-300",
+            showNavbar ? "translate-y-0" : "-translate-y-[200%]",
           )}
         >
           <div className="flex-none lg:hidden">

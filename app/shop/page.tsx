@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function ShopPage() {
   return (
-    <div className="bg-white pt-28 pb-16 min-h-[70vh]">
+    <div className="bg-white pt-40 pb-16 min-h-[70vh]">
       <div className="container px-4 mx-auto">
         <SpreadShop />
       </div>

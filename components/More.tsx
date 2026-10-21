@@ -39,6 +39,7 @@ const courseDetailsWorkout = [
     description:
       "3 steht für 3 Runden, 6 für 6 Übungen, 5 für 5 Atemzüge Pause - Ob Functional Training Konzepte, Yoga jeglicher Art, DEEPWORK, HII-Training, Combat Training, Dance Exercises, Pilates oder Strength Training, diese Formel garantiert ein einfaches, kraftvolles und herausragendes Kursformat, das sofort zum Erfolg führen kann.",
   },
+
   {
     label: "HOT IRON®",
     description: `Das Langhantel-System für die richtigen Formen an den richtigen Stellen - HOT IRON® ist für jeden geeignet, der seinen Körper formen, straffen und schützen möchte. HOT IRON® formt Deine Muskeln an all den richtigen Stellen. 
@@ -90,6 +91,11 @@ Für diese Stunde brauchst Du weder Vorkenntnisse im Yoga noch im Tanz, hier kan
     label: "Happy Hips",
     description: `Eine gut ausgeprägte Hüftmobilität bzw. -beweglichkeit ist essentiell für das perfekte Durchführen z. B. Kniebeugen. Leider trägt die typische Schreibtisch-Sitzposition nicht positiv zu einer Hüftmobilität. Bei sitzender Tätigkeit verkümmert der Hüftbeuger, die Gesäßmuskulatur erschlafft und die eigentliche Funktion der Hüfte wird “deaktiviert”. 
     In dieser Einheit werden diverse Übungen, um die Beweglichkeit sowie Mobilität in der Hüfte nachhaltig zu verbessern, ausgeführt. Die Übungen werden sukzessive erarbeitet und zu einem kleinen Flow zusammengestellt.`,
+  },
+  {
+    label: "BODYART",
+    description:
+      "Bodyart ist ein ganzheitliches, funktionales Bewegungskonzept, das von Robert Steinbacher entwickelt wurde. Es trainiert den Körper als Einheit und verbindet Kraftübungen, Atemtechniken und mentale Entspannung. Trainiert wird ausschließlich mit dem eigenen Körpergewicht. Es kombiniert Elemente aus Yoga, Pilates, Funktionstraining, Tanz, Tai Chi/Qi Gong sowie der Physiotherapie.  Phasen der Anspannung und Kraft wechseln sich mit Dehnung und Entspannung ab (Anspannen – loslassen, stabilisieren – mobilisieren). Durch verschiedene Schwierigkeitsgrade und Modifikationen ist das Training sowohl für Anfänger als auch für Fortgeschrittene geeignet.  Es verbessert die Körperhaltung, löst Verspannungen, kräftigt die tiefe Rumpfmuskulatur (Core) und fördert das seelische sowie körperliche Gleichgewicht.",
   },
 ];
 function More() {

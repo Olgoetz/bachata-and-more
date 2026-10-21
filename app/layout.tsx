@@ -5,6 +5,7 @@ import "./globals.css";
 import { Chivo } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import PromoBanner from "@/components/PromoBanner";
 import ScrollToTopButton from "@/components/scroll-to-top-button";
 import { PRODUCTION_DOMAIN } from "@/lib/constants";
 
@@ -26,6 +27,7 @@ export default function RootLayout({
   return (
     <html lang="de">
       <body className={chivo.className}>
+        <PromoBanner />
         <Navbar />
         {children}
         <Footer />

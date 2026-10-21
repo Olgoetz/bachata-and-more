@@ -1,6 +1,6 @@
 const Impressum = () => {
   return (
-    <div id="events" className="py-16 0g-white">
+    <div id="events" className="pt-40 pb-16 bg-white">
       <div className="container px-4 mx-auto">
         <h1 className="mt-4 text-xl uppercase font-bold text-[#FFC08E]">
           Impressum
@@ -9,7 +9,7 @@ const Impressum = () => {
           <p className="font-bold">Angaben gemäß § 5 TMG</p>
           <br />
           <p>Götz und Süßbauer GbR</p>
-          <p>Luxemburger Str. 192, D-50937 Köln</p>
+          <p>Elektrastraße 9B, D-81925 Köln</p>
           <p>Tel. 0176 / 31 73 77 82</p>
           <p>info@bachata-and-more.de</p>
           <br />
