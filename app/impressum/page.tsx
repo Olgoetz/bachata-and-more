@@ -9,7 +9,7 @@ const Impressum = () => {
           <p className="font-bold">Angaben gemäß § 5 TMG</p>
           <br />
           <p>Götz und Süßbauer GbR</p>
-          <p>Elektrastraße 9B, D-81925 Köln</p>
+          <p>Elektrastraße 9B, D-81925 München</p>
           <p>Tel. 0176 / 31 73 77 82</p>
           <p>info@bachata-and-more.de</p>
           <br />
